@@ -1,0 +1,1 @@
+The following page will denote the Hardware used on Romi for the term project
